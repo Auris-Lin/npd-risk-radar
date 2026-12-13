@@ -8,7 +8,7 @@
 
 ## 在线查阅
 
-* **网页版直接访问**：`https://<你的GitHub用户名>.github.io/npd-risk-radar/`
+* **网页版直接访问**：`https://auris-lin.github.io/npd-risk-radar/`
   *(开启 GitHub Pages 后即可通过浏览器直接打开，适配手机与桌面端)*
 * **离线使用**：下载仓库中的 `index.html`，双击即可在任意本地浏览器中离线秒开，零外部依赖、不上传任何记录。
 
